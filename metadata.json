@@ -1,0 +1,6 @@
+{
+  "name": "AK Fast Food Corner",
+  "description": "A modern, responsive fast-food ordering and tracking web application with interactive cart, order tracking, and clean UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
